@@ -41,6 +41,8 @@ A curated, fact-checked directory of **free, zero-signup browser web apps** for 
 
 ## New Year's Eve Time Capsules & Memory Jars
 
+- **[ElseSelf — Letter From Your Future Self](https://elseself.life/letter-from-your-future-self?utm_source=github&utm_medium=referral&utm_campaign=new_year_letters)** — A free, no-signup browser activity for New Year's Eve. Pick a turning point, read a fictional letter from an alternate self and write back. Try it with a friend and compare which choice you would change. The letters are interactive fiction, not scheduled messages. Maintained by the owner of this list.
+
 - **[New Year Jar (`newyearjar.com`)](https://newyearjar.com/)** — Collaborative 2026 memory & 2027 wish glass jar. Share one link or `9:16` Story card so friends drop up to 2 folded slips (2026 Memory, 2027 Wish, Inside Joke, Midnight Toast) encrypted in-browser until Midnight January 1, 2027.
   - **[40 New Year Memory Jar Note Ideas](https://newyearjar.com/new-year-memory-jar)** · **[Long-Distance NYE Activities](https://newyearjar.com/nye-activities-long-distance-friends)**
   - **[Español: Frasco de Año Nuevo 2027 (`newyearjar.com/es`)](https://newyearjar.com/es)** — Cápsula digital de recuerdos 2026 y deseos 2027 para abrir en Nochevieja.
