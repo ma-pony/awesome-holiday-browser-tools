@@ -27,6 +27,7 @@ A curated, fact-checked directory of **free, zero-signup browser web apps** for 
 - **[Instagram Story Christmas Tree Link Guide](https://decoratemytree.org/instagram-story-christmas-tree)** — Step-by-step `1080×1920` (9:16) Story card export and Link Sticker placement preview.
 - **[Long-Distance Christmas Eve Reveal Guide](https://decoratemytree.org/long-distance-christmas-tree)** — Cross-timezone sealed Christmas Eve unlock (`Dec 24 00:00 UTC+12` / `Dec 23 12:00 UTC`) with `.ics` & Google Calendar reminders.
 - **[Español: Decora Mi Árbol (`decoratemytree.org/es`)](https://decoratemytree.org/es)** — Versión gratuita en español para compartir por WhatsApp e Instagram con sello opcional hasta Nochebuena (24 de diciembre).
+- **[Advent With Friends (`adventwithfriends.giving`)](https://adventwithfriends.giving/)** — Free, zero-login shared 12- or 24-door Christmas advent calendar. Create a calendar, share one link, and friends leave private notes (up to 200 characters) behind each door to open from December 1 or 13 through December 24. Works in mobile and desktop browsers; no app install or account for the maker or guests. Independent site, not affiliated with any app or other calendar service.
 
 ---
 
